@@ -32,7 +32,7 @@ School of Computer Science and Engineering
 | **2** | HTML5 Web Page Development | Event Registration Page | `practical2.html` |
 | **3** | CSS | Responsive College Course Page | `practical3.html`, `practical3-style.css` |
 | **4** | JavaScript Fundamentals | Simple Calculator | `practical4.html`, `practical4-script.js` |
-| **5** | Web Hosting and Deployment | College Event Website (TechFest 2027) | `practical5.html`, `practical5-style.css`, `images/banner.svg` |
+| **5** | Web Hosting and Deployment | College Event Website (TechFest 2027) | `practical5.html`, `practical5-style.css`, `banner.svg` |
 
 ## 📁 Folder Structure
 
