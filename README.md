@@ -20,7 +20,7 @@ School of Computer Science and Engineering
 
 | Name | Roll No. |
 |------|----------|
-| _your name_ | _your roll number_ |
+| Abhinav Kumar | RU-26-01448 |
 
 ---
 
